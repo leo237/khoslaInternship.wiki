@@ -182,7 +182,7 @@
 *   Ran jMeter tests on MDS model. Performance is very similar to previous results with all services running on the same system. 
 *   The Multi Dimensional Scaling model requires you to assign systems that have Data Services running, have higher RAM; Query Services have higher CPU power.
 
-        *   2 Data Services running on : 4.88 GB RAM each.
+    *   2 Data Services running on : 4.88 GB RAM each.
     *   1 Index Service running on 4.88 GB RAM. 4vCPUSs. 
     *   1 Query Service running on 4vCPUs. 
 
@@ -193,7 +193,7 @@
 *   Going through MapR. Reading documentation. 
 *   Going through entire MapR environment and infrastructure.
 
-        *   It does not have a single name node.  Therefor no single point of failure.
+    *   It does not have a single name node.  Therefor no single point of failure.
     *   Name node generally behaves as the bottleneck in Hadoop.
 **   It saves meta data on every node. 
     *   It has Volumes. Volumes have containers. 
