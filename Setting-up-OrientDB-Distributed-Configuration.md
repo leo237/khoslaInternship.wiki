@@ -79,7 +79,7 @@ Once configured, you are good to start the distributed database.
 *   Now you have the distributed databases set up! 
 *   If you want to change configuration of individual databases head to your OrientDB/databases/xyz. Edit the distributed-config.json. You can set your database to be asynchronous/synchronous here. Also you can configure sharding here, which cluster goes to which node (wrt _nodename!!)_
 
-**Setting OrientDB to work with jMeter.**
+**Setting up and running jMeter.**
 
 *   Download and install jMeter [ [](http://jmeter.apache.org/download_jmeter.cgi)http://jmeter.apache.org/download_jmeter.cgi ]
 *   In your jMeter home folder, navigate to /lib. Copy the JDBC driver of OrientDB here. 
