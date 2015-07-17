@@ -5,15 +5,11 @@
 *   Open the web console by going to _host:_2480/
 *   Click on setup. Give your hostname as amazon EC2 instance Public DNS. This helps in recognizing servers even across data centers. 
 *   Click whether you want to start a cluster or join a cluster
-
-        *   If you want to start a cluster,
-
-                *   Click on the type of service you want. Data, Index or Service, running on your  server.
+    *   If you want to start a cluster,
+        *   Click on the type of service you want. Data, Index or Service, running on your  server.
         *   Give a administrator user name and password. 
-
-        *   If you want to join a cluster,
-
-                *   Give the hostname of the cluster you want to join.
+    *   If you want to join a cluster,
+        *   Give the hostname of the cluster you want to join.
         *   Give the username and password of the cluster you want to join. 
 
 *   Once inside, you can now monitor your database server. 
