@@ -25,8 +25,8 @@ In the Multi Dimensional Model, the three services that are running on your serv
 * Using public dns of EC2 as hostname helps locate servers across and within data centers. 
 * This also is a problem because everytime you shut your instances down, the public dns changes. This would require you to re-install couchbase again and set things up fresh. 
 * You can maybe create a bashfile that will do re-intallation for you. 
-    sudo dpkg -r couchbase-server
-    sudo dpkg --purge couchbase-server
-    sudo rm -r /opt/couchbase
-    cd ~/couchbase
-    sudo dpkg -i couchbase-server-enterprise_4.0.0-beta-ubuntu14.04_amd64.deb
+        sudo dpkg -r couchbase-server
+        sudo dpkg --purge couchbase-server
+        sudo rm -r /opt/couchbase
+        cd ~/couchbase
+        sudo dpkg -i couchbase-server-enterprise_4.0.0-beta-ubuntu14.04_amd64.deb
