@@ -150,7 +150,7 @@
 *   Inserted zips records to database. 
 *   Ran jMeter tests on single node read. 
 
-        *   Set up Replication on Couchbase (XDCR) by using hostname as Public DNS. This helps in discovery across datacenters.
+*   Set up Replication on Couchbase (XDCR) by using hostname as Public DNS. This helps in discovery across datacenters.
 
 *   XDCR is synchronous. 
 *   Inserted zips records to this XDCR configuration. 
