@@ -65,3 +65,4 @@ Results of REST API.
 *   About 60 requests/second on a single REST based server.
 *   About 60 requests/second on four servers with a load balancer on top managing incoming connections. 
 *   Conclusion : The bottleneck is definitely on the database end.
+
