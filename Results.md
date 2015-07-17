@@ -26,19 +26,19 @@ _<u>Asynchronous Update</u>_
 
 Note: Database of zip codes. Pincode field is indexed. 
 
-<u>Single Node</u>
+<u>Single Node</u>    
 *1000 threads over 10 seconds on SINGLE node
     -Time: 29s
     -Roughly about 34.6 requests/second
     -slower than OrientDB with similar configuration
 
-<u>Two nodes</u>
+<u>Two nodes</u>   
 *1000 threads over 10 seconds on Two nodes. Synchronous Updates
     -Time: 97s
     -Roughly about 10.4 requests/second
     -Faster than OrientDB considering it is synchronous. 
 
-<u>Four nodes MDS</u>
+<u>Four nodes MDS</u>    
 
 *   4 Nodes. 2 running Data Services. 1 running Index and 1 running Query services. 1000 threads over 10 seconds. 
 
