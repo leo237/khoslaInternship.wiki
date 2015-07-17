@@ -7,7 +7,7 @@
 
 *   ./jmeter -n -t <path of .jxm file> -l <path of listener file, where results will be stored>
 
->The parameters are 
->-n : This will start jmeter in non-GUI mode.
->-t : Specify the target jxm file
->-l : Specify the listener file. This will store the results into this file
+>The parameters are   
+>-n : This will start jmeter in non-GUI mode.  
+>-t : Specify the target jxm file   
+>-l : Specify the listener file. This will store the results into this file  
