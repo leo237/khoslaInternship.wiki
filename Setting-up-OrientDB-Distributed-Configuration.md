@@ -68,7 +68,7 @@ Edit the hazelcast.xml file and make necessary changes
     </hazelcast>
 
 *   In the above xml file, inside network -> Join, set either multicast or aws or tcp-ip enabled=true and the rest false. In the above case I have set tcp-ip to true and have specified the member nodes' IP Addresses.
-*   If you have selected <aws enabled="true">, set your access key and secrety key (configured on AWS)
+*   If you have selected aws enabled="true", set your access key and secrety key (configured on AWS)
 
 Once configured, you are good to start the distributed database. 
 
