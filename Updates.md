@@ -169,9 +169,9 @@
 *   Configured things again.
 *   Learnt about Multi Dimensional Scaling
 
-        *   Three things.
+    *   Three things.
 
-                *   Data : This is the basic get/put/insert. The data is stored and managed in these nodes. They required higher RAM since this has to be kept in memory.
+        *   Data : This is the basic get/put/insert. The data is stored and managed in these nodes. They required higher RAM since this has to be kept in memory.
         *   Index : This is the node that constantly builds and updates indexes. The index building part is done separately on another node to keep the rest of the machines free.
         *   Query : This is the node that is used for querying operations. All the queries are directed here. To process these queries, higher CPU power is required in these nodes to process more and more queries. These queries are then directed to the index servers to fetch the actual data after queries are processed. 
 
