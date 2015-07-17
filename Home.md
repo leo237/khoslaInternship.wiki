@@ -21,16 +21,16 @@
 
 Edit the hazelcast.xml file and make necessary changes
 
-   <?xml version="1.0" encoding="UTF-8"?>
-   <!-- ~ Copyright (c) 2008-2012, Hazel Bilisim Ltd. All Rights Reserved. ~
+    <?xml version="1.0" encoding="UTF-8"?>
+    <!-- ~ Copyright (c) 2008-2012, Hazel Bilisim Ltd. All Rights Reserved. ~
            ~ Licensed under the Apache License, Version 2.0 (the "License"); ~ you may
            not use this file except in compliance with the License. ~ You may obtain
            a copy of the License at ~ ~ [](http://www.apache.org/licenses/LICENSE-2.0)http://www.apache.org/licenses/LICENSE-2.0 ~
-           ~ Unless required by applicable law or agreed to in writing, software ~ distributed
+    ~ Unless required by applicable law or agreed to in writing, software ~ distributed
            under the License is distributed on an "AS IS" BASIS, ~ WITHOUT WARRANTIES
            OR CONDITIONS OF ANY KIND, either express or implied. ~ See the License for
            the specific language governing permissions and ~ limitations under the License. -->
-   <hazelcast
+    <hazelcast
            xsi:schemaLocation="[](http://www.hazelcast.com/schema/config)http://www.hazelcast.com/schema/config hazelcast-config-3.0.xsd"
            xmlns="[](http://www.hazelcast.com/schema/config)http://www.hazelcast.com/schema/config" xmlns:xsi="[](http://www.w3.org/2001/XMLSchema-instance)http://www.w3.org/2001/XMLSchema-instance">
            <group>
@@ -65,7 +65,7 @@ Edit the hazelcast.xml file and make necessary changes
            <executor-service>
                    <pool-size>16</pool-size>
            </executor-service>
-   </hazelcast>
+    </hazelcast>
 
 *   In the above xml file, inside network -> Join, set either multicast or aws or tcp-ip enabled=true and the rest false. In the above case I have set tcp-ip to true and have specified the member nodes' IP Addresses.
 *   If you have selected <aws enabled="true">, set your access key and secrety key (configured on AWS)
