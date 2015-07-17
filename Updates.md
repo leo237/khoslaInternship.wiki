@@ -242,3 +242,12 @@
 
 *   Got rid of gevent server. Changed it completely to run on Tornado's default server using Twisted. Got help from a developer of Tornado with Twisted on Tornado. [ [](http://stackoverflow.com/questions/31437022/twisted-api-for-couchbase-not-working-with-python-tornado)http://stackoverflow.com/questions/31437022/twisted-api-for-couchbase-not-working-with-python-tornado ]
 *   Fifth Elephant Live Stream. Interesting sessions on how CAP theorem vs PACELC theorem, Product recognition done by Indix etc. 
+
+**Day 30: 17/7/2015**
+* Documentation
+* Documentation
+* Documentation
+
+I forgot to mention,
+
+* Documentation
