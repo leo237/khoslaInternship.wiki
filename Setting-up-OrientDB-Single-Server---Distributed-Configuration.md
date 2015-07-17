@@ -17,7 +17,7 @@
 **Setting up Distributed Configuration**
 
 *   Navigate to OrientDB/config.
-*   Open up hazelcast.xml
+*   Open up hazelcast.xml. Editing this file will help you connect to other database instances. 
 
 Edit the hazelcast.xml file and make necessary changes
 
