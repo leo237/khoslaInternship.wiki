@@ -14,7 +14,7 @@
 
 *   Once inside, you can now monitor your database server. 
 
-The three services that are running on your server are Data Services, Index Services and Query Services.
+In the Multi Dimensional Model, the three services that are running on your server are Data Services, Index Services and Query Services.
 
 *   Data  : This is the basic get/put/insert. The data is stored and managed in  these nodes. They required higher RAM since this has to be kept in  memory.
 *   Index  : This is the node that constantly builds and updates indexes. The  index building part is done separately on another node to keep the rest  of the machines free. Requires higher RAM again. 
