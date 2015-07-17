@@ -70,3 +70,14 @@ Results of REST API.
 *   About 60 requests/second on four servers with a load balancer on top managing incoming connections. 
 *   Conclusion : The bottleneck is definitely on the database end.
 
+
+**Verdict**
+
+* OrientDB is slightly better with respect to performance of handling requests/second
+* OrientDB is much much better because it provides the flexibility of customizing how exactly you want your data to be stored and replicated. 
+* Couchbase is a clear winner when it comes to the ease of use and the entire process of setting things up. The entire experience of setting database is a pleasure.
+* Couchbase provides live server statistics and metrics. Couchbase community edition lacks this! 
+* Couchbase 3.0 has the option of Auto-Sharding which is not available in OrientDB yet. In OrinetDB there is only manual sharding. 
+* Couchbase 4.0 gives you the MDS model with which you can optimize your queries/index and data storing servers in the way you want to. You can have instances with more RAM for your index and data servers and more CPU for query server. This way you don't have to invest heavily on machines with all facilities on all instances. 
+* The couchbase 4.0, which has the MDS model, is still in development phase. It will be ready only in September. They have promised better performance in it. 
+
