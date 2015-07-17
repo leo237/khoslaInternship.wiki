@@ -122,7 +122,7 @@
 *   Deleted one database by mistake. Things got screwed again. 
 *   Reconfigured both databases. Lessons learnt:
 
-        *   Database will not get configured to required states, if the nodenames change. In case you decide to create a new node, then the updated distributed-config files will have names of all the nodes that are a part of that cluster. So in case you try to update the database, then it will give the error "Quorum cannot be reached because there are no nodes available". 
+    *   Database will not get configured to required states, if the nodenames change. In case you decide to create a new node, then the updated distributed-config files will have names of all the nodes that are a part of that cluster. So in case you try to update the database, then it will give the error "Quorum cannot be reached because there are no nodes available". 
     *   To create a database, always create the database on single cluster. First create it manually using the studio. Or using SQL, don't forget to add plocal. Then add stuff to the database to successfully create the database. 
 
 *   Testing indexed database with asynchronous updates. 
