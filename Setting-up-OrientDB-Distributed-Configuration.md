@@ -39,7 +39,7 @@ Edit the hazelcast.xml file and make necessary changes
            </group>
            <properties>
                    <property name="hazelcast.local.localAddress">52.1.88.217</property>
-           </properties><!-- **C**URRENT INSTANCE'S PUBLIC IP ADDRESS-->
+           </properties><!-- CURRENT INSTANCE'S PUBLIC IP ADDRESS-->
            <network>
                    <port auto-increment="true">2434</port>
                    <public-address>52.1.88.217</public-address>  <!--CURRENT INSTANCE'S PUBLIC IP ADDRESS-->
