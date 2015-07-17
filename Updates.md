@@ -68,7 +68,7 @@
 
 *   Have to setup new EC2 instances on Khosla Labs account.  This is the to do list :- 
 
-        *   Install Java. 
+    *   Install Java. 
     *   Install Pip.
     *   Install PyOrient.
     *   Download Orient. [copy existing folder and change node name]
@@ -102,18 +102,18 @@
 *   Created Index on the database. To create an index, you NEED to add a property. Without a property, you can't create an index on that property. 
 *   Okay. This is so screwed up. 
 
-        *   DO NOT EVER TRY TO CREATE A DATABASE ON THE CLUSTER. Start a normal server. Create a database. When everything is good and you are happy, stop the server.
+    *   DO NOT EVER TRY TO CREATE A DATABASE ON THE CLUSTER. Start a normal server. Create a database. When everything is good and you are happy, stop the server.
     *   Check the databases folder and go to your <database-name> folder. If you find more than one file, then database has been successfully created. 
     *   Now you can do two things.
 
-                *   Start the distributed server. The said database will automatically copy itself to other databases in the cluster.  [autoDeploy=true]  ==> This method is very slow.
+        *   Start the distributed server. The said database will automatically copy itself to other databases in the cluster.  [autoDeploy=true]  ==> This method is very slow.
         *   Manually copy the <database-name> folder from databases folder to all your cluster and set them up. ==> This is a much faster method and is the recommended method.
 
 *   Created Index on distributed server. Synchronous replication currently in use. Works beautifully. 
 *   Conducted tests. 500 threads over 35 seconds. No challenge to the server. Finishes it in 36.3s. At about 13.8 requests/second.
 *   Conducted tests 1000 threads over 10 seconds. Server took about 128 seconds. Roughly about 7.8 requests/second.
 
-        *   Latency decreased. But load was increased by 7 times [threads increased 2 times and time decreased by 3.5 times] but performance decreased only 1.78 times. 
+*   Latency decreased. But load was increased by 7 times [threads increased 2 times and time decreased by 3.5 times] but performance decreased only 1.78 times. 
 
 *   Conducted tests on 1000 threads over 10 seconds on SINGLE node. Server takes 12.1 seconds. Roughly processes 82.9 requests/second. Performance is much much faster.
 
