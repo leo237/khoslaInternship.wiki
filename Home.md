@@ -2,5 +2,5 @@
 * [Setting up Orient DB](https://github.com/leo237/khoslaInternship/wiki/Setting-up-OrientDB-Single-Server---Distributed-Configuration)
 * [Setting up jMeter](https://github.com/leo237/khoslaInternship/wiki/Setting-up-jMeter)
 * [Results](https://github.com/leo237/khoslaInternship/wiki/Results)
-* [Updates[(https://github.com/leo237/khoslaInternship/wiki/Updates)
+* [Updates](https://github.com/leo237/khoslaInternship/wiki/Updates)
 * [Setting up tornado server](https://github.com/leo237/khoslaInternship/wiki/Setting-up-Tornado-Server)
