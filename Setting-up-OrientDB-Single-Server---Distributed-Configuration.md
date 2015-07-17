@@ -78,14 +78,3 @@ Once configured, you are good to start the distributed database.
 *   Your distributed database should start up! In case it doesn't please try to add all the necessary hazelcast file to your OrientDB/lib. You can find the files here : [](http://hazelcast.org/download/)http://hazelcast.org/download/
 *   Now you have the distributed databases set up! 
 *   If you want to change configuration of individual databases head to your OrientDB/databases/xyz. Edit the distributed-config.json. You can set your database to be asynchronous/synchronous here. Also you can configure sharding here, which cluster goes to which node (wrt _nodename!!)_
-
-**Setting up and running jMeter.**
-
-*   Download and install jMeter [ [](http://jmeter.apache.org/download_jmeter.cgi)http://jmeter.apache.org/download_jmeter.cgi ]
-*   In your jMeter home folder, navigate to /lib. Copy the JDBC driver of OrientDB here. 
-*   Create a new *.jxm file, which will be your jmeter test file. 
-*   To start jMeter testing, move to the bin folder and execute
-
-*   ./jmeter -n -t <path of .jxm file> -l <path of listener file, where results will be stored>
-
-*
