@@ -48,12 +48,12 @@ Note: Database of zip codes. Pincode field is indexed.
 
 *   32k seconds past. Thing holds up just fine. Hardly 10ish active requests per second.
 *   Time : 5137s. The number of requests that were being sent towards the end decreased for some reason. 
-*   Roughly about 10.5 requests/second. 0 Errors.
+*   Roughly about 10.5 requests/second. 0 Errors.   
 ***
 *   4 nodes. 2 Data Services. 1 Index service. 1 Query service. 72,000 threads over 1 hours.
 *   51113 threads processed. 3571s. 
 *   Roughly 14.3 requests/seconds.
-*   Error 1048 (2%). 
+*   Error 1048 (2%).    
 ***
 *   THE REASON FOR SUCH LOW PERFORMANCE was because every time it was querying the database, it was trying to establish a connection. This was very expensive. It was taking almost 0.5 seconds for that. 
 *   To fix this, build a REST based API that uses a single connection. 
