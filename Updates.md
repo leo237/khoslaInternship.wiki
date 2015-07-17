@@ -206,7 +206,7 @@
 *   Tested couchbase again. Struggled at 20 requests per second.
 *   Attended a call with Couchbase.
 
-        *   Couchbase 4.0 is not ready. Will be ready by Septemeber end
+    *   Couchbase 4.0 is not ready. Will be ready by Septemeber end
     *   Couchbase 3.0 is the way to go. 
 
 *   Decreased JVM heapsize to 2MB for jMeter. The heap size is inversely proportional to the number of threads it can process at a given time. 
@@ -241,4 +241,4 @@
 **Day 29: 16/7/2015**
 
 *   Got rid of gevent server. Changed it completely to run on Tornado's default server using Twisted. Got help from a developer of Tornado with Twisted on Tornado. [ [](http://stackoverflow.com/questions/31437022/twisted-api-for-couchbase-not-working-with-python-tornado)http://stackoverflow.com/questions/31437022/twisted-api-for-couchbase-not-working-with-python-tornado ]
-*   Fifth Elephant Live Stream. 
+*   Fifth Elephant Live Stream. Interesting sessions on how CAP theorem vs PACELC theorem, Product recognition done by Indix etc. 
