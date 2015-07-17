@@ -20,6 +20,10 @@ _<u>Synchronous Updates</u>_
     *   Roughly about 7.8 requests/second.  
 
 _<u>Asynchronous Update</u>_
+* 1000 threads over 10 seconds [2nodes. Replication]
+    * Time : 13 seconds
+    * Roughly 79.3 requests/second
+    * Performance much better than synchronous reads. 
 
 **Couchbase**
 
