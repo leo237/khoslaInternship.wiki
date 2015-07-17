@@ -81,3 +81,6 @@ Results of REST API.
 * Couchbase 4.0 gives you the MDS model with which you can optimize your queries/index and data storing servers in the way you want to. You can have instances with more RAM for your index and data servers and more CPU for query server. This way you don't have to invest heavily on machines with all facilities on all instances. 
 * The couchbase 4.0, which has the MDS model, is still in development phase. It will be ready only in September. They have promised better performance in it. 
 
+Use OrientDB where you need absolute control over where your data needs to be stored and how your replication needs to be. Also OrinetDB supports ACID transactions, so use it if you are maintaining transactions. 
+
+Use Couchbase 4.0 if you want to separate your data, index and query services. If you want to spend less time on database configuration and want real time analysis of how your databases in your cluster are performing, go for Couchbase. 
