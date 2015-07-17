@@ -6,7 +6,7 @@
 
 **Setting up Single Server**
 
-*   Move to <orientDB_Home_directory>/bin [Henceforth the orientDB Home folder will be referred as OrientDB]
+*   Move to OrientDB/bin [Henceforth the orientDB Home folder will be referred as OrientDB]
 *   Start ./server.sh to fire up a OrientDB server.
 *   Set your node name to something meaningful so that you can use this name later, in case you want to use a distributed configuration.
 *   Set a password. 
